@@ -1,0 +1,23 @@
+[include]
+	path = ~/.gitconfig-user
+[core]
+	editor = nvim
+	pager = less
+	quotepath = false
+[alias]
+	s = status
+	g = log --oneline --decorate --graph --branches --tags --remotes
+	difff = diff --word-diff
+	cm = commit
+	sub = submodule
+	for = submodule foreach
+	sid = "!f() { git show --format='%h' --no-patch $1 | cat; }; f"
+	lid = "!f() { git show --format='%H' --no-patch $1 | cat; }; f"
+[color]
+	ui = true
+[http]
+	postBuffer = 157286400
+[safe]
+	directory = *
+[diff]
+	indentHeuristic = true
